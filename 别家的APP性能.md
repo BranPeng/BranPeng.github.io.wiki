@@ -44,7 +44,7 @@ CPU是3.9%，此时的内存占用是102.06M
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance4.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance4.jpg)
 
 CPU是2.9%，此时的内存占用是77.02M
 
@@ -56,7 +56,7 @@ CPU是2.9%，此时的内存占用是77.02M
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance4.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance5.jpg)
 
 **3.1**
 
@@ -64,15 +64,15 @@ CPU是2.9%，此时的内存占用是77.02M
 
 第一次：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance5.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance6.png)
 
 第二次：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance6.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance7.png)
 
 第三次：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance7.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance8.png)
 
 得到最终今日头条的平均值是：1.3s
 
@@ -82,15 +82,15 @@ CPU是2.9%，此时的内存占用是77.02M
 
 第一次：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance8.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance9.png)
 
 第二次：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance9.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance10.png)
 
 第三次：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance10.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance11.png)
 
 得到最终贝壳找房的平均值是：954.66ms
 
@@ -124,7 +124,7 @@ slowest intializers
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance11.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance12.png)
 
 然后我们注入如下代码：获取首页控制器的viewDidLoad到viewDidAppear的执行时间
 
@@ -167,7 +167,7 @@ CHConstructor{
 }
 ```
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance12.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance13.png)
 
 可以看到他第一个控制器的时间约为0.24s，当然网络请求后的渲染时间此处是没有统计的，有兴趣的大家可以再hook网络那部分。
 
@@ -177,7 +177,7 @@ CHConstructor{
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance13.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance14.png)
 
 以下是hook的代码：
 
@@ -207,7 +207,7 @@ CHConstructor{
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance14.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance15.png)
 
 此处页面稳定后的帧率是接近60，可以看出今日头条优化的还是可以的。
 
