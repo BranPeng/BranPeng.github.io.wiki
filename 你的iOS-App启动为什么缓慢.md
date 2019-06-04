@@ -25,7 +25,7 @@ Apple建议应用的启动时间控制在400ms之下。并且必须在20s以内�
 
 通过Xcode中的Edit Scheme -> Run -> Argument，设置参数DYLD_PRINT_STATISTICS值为1
 
-    ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/preMain.png)
+  ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/preMain.png)
 
 这里使用的Objective-C项目，iPad Air2，系统iOS10.3
 ```
