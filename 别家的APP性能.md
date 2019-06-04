@@ -8,4 +8,4 @@ APP的性能大家应该都比较关注，那么咱们的自己APP性能如何�
 
 如图：
 
-       ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance.png)
