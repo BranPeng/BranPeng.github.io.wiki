@@ -56,7 +56,7 @@ CPU是2.9%，此时的内存占用是77.02M
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance5.jpg)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance5.png)
 
 **3.1**
 
