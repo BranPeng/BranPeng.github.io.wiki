@@ -124,7 +124,7 @@ slowest intializers
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance12.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance12.jpg)
 
 然后我们注入如下代码：获取首页控制器的viewDidLoad到viewDidAppear的执行时间
 
@@ -177,7 +177,7 @@ CHConstructor{
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance14.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance14.jpg)
 
 以下是hook的代码：
 
@@ -207,7 +207,7 @@ CHConstructor{
 
 如图：
 
-   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance15.png)
+   ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance15.jpg)
 
 此处页面稳定后的帧率是接近60，可以看出今日头条优化的还是可以的。
 
