@@ -6,5 +6,5 @@ APP的性能大家应该都比较关注，那么咱们的自己APP性能如何�
 
 下面我们对这个指标以2个APP进行性能分析，分别是贝壳找房2.6.1版本、今日头条7.2.2版本。手机我们使用12.2系统的iPhoneX。我们借助于Instruments中的Activity Monitor工具进行分析。首先我们去拿到这几个ipa的脱壳包（这里可以借鉴这两篇文章，传送门一->[点击我](https://www.ianisme.com/ios/2476.html), 传送门二->[点击我](https://www.ianisme.com/ios/2326.html)；或者可以去越狱市场直接下载脱壳好的包），脱壳后使用development的证书进行重签名（可以参考：[传送门](https://www.ianisme.com/ios/1858.html)->点击我）。然后我们将这两个包安装到手机中去。
 
-如图：
+如图：  
       ![](https://github.com/BranPeng/BranPeng.github.io/blob/master/performance/performance.png)
